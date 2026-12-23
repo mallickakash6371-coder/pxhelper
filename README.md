@@ -2,9 +2,9 @@
 
 A community guide to PrismaX with streaming AI chat, saved conversations, voice playback and links to project resources.
 
-[Explore PX Helper](https://pxhelper.netlify.app/)
+[Explore PX Helper](https://azitt90-pxhelper.vercel.app/)
 
-[![PX Helper · PrismaX AI Assistant screenshot](preview.jpg)](https://pxhelper.netlify.app/)
+[![PX Helper · PrismaX AI Assistant screenshot](preview.jpg)](https://azitt90-pxhelper.vercel.app/)
 
 ## Run locally
 
