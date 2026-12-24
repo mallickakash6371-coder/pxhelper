@@ -1,0 +1,54 @@
+[
+  [
+    "WHAT IS PRISMAX?",
+    "PrismaX is a robotics-native service layer — \"The Service Layer for Physical AI.\"\nPrismaX is building the infrastructure layer to bridge robotics and mainstream adoption through AI.\nOfficial website: https://www.prismax.ai/\nCopyright: ©2025 All rights reserved to PrismaX."
+  ],
+  [
+    "MISSION",
+    "\"Everything that moves will eventually become autonomous.\"\nPrismaX serves as a base layer for real-world AI robotics, addressing key challenges in teleoperation and robotics foundation models. They are establishing a new standard for fair use in the industry — one where the data that powers models generates revenue, which is returned to the communities that create the data."
+  ],
+  [
+    "LEADERSHIP & CORE TEAM",
+    "- Bayley Wang: CEO & Co-Founder. MIT CSAIL alumnus, expert in consumer electronics and advanced robotics algorithms. Quote: \"The launch of our tele-op platform is the first step towards mainstream adoption.\"\n- Chyna Qu: Co-Founder & Ecosystem Architect. Expert in bimanual robotics hardware infrastructure and Web3 coordination.\n- Ria Riaz: Decentralized Operations Lead. Coordinates the global validator node network and data ingestion pipelines."
+  ],
+  [
+    "COMMUNITY MODERATORS",
+    "- Vivian: Marketing Ops Lead & Event Manager (Discord: @vivian_li_happy_05939, X: @vivianrobotics). Manages AMAs, collaborations, and community events.\n- WanXin: Community Moderator (Discord: @wanxinsg123). Supports member onboarding and community safety.\n- Max: Community Moderator & Teleoperator (Discord: @maxcc0294_26680). Active teleoperation validator."
+  ],
+  [
+    "FUNDING",
+    "- Total funding: $11M funding round\n- Lead investor: a16z (Andreessen Horowitz) via its CSX arm — $7M investment\n- PrismaX emerged from stealth mode in June 2025"
+  ],
+  [
+    "THE THREE PILLARS OF PRISMAX",
+    "PrismaX focuses on three essential pillars of the robotics industry:\n\n1. **DATA**\n   - Building protocols and mechanisms to validate and incentivize large-scale visual data\n   - Allowing robotics datasets to scale to the same heights as text data\n   - Enabling previously unattainable levels of accuracy and reliability in real-world robotics\n\n2. **TELEOPERATION (TELE-OP)**\n   - Defining a uniform standard for teleoperation\n   - Providing turnkey access to operators, payments, and designs\n   - So robotics companies can focus on what makes them different\n   - Platform launched: August 2025, announced at inaugural RoboCon by PrismaX event\n\n3. **MODELS**\n   - Collaborating with AI teams to build robotics foundation models\n   - Building foundation models that power increasingly autonomous robots"
+  ],
+  [
+    "THE DATA-MODEL-TELE-OP FLYWHEEL",
+    "These three pillars function as a data flywheel:\n- Large-scale data builds better foundation models\n- Better models boost teleoperation efficiency\n- Teleoperation fuels more real-world data collection\n- Completing the loop for autonomous robots\n- More robots → more data → better AI → more productivity → more robots"
+  ],
+  [
+    "TELEOPERATIONS PLATFORM",
+    "- Launched: August 12, 2025\n- Announced at: RoboCon by PrismaX (inaugural event)\n- Function: Allows users to log in and remotely operate a robotic arm\n- Future: Will enable access to various robots\n\n### Supported Robots on the Platform:\n- Unitree G1\n- Ubtech Walker\n- Pollen Robotics Reachy 2\n- K-Scale Labs K-Bot\n- Boardwalk Robotics Alex\n- Enchanted Tools Mirokai\n- MIT Mini-Cheetah\n- Unitree Go2-W\n\n### Robot Control & Teleoperation Membership Tiers:\n- Explorer Member (Free): Cost is free; allows users to participate, perform remote robot operations (shared pool queue/priority, subject to public waiting lists), and earn base Prisma Points.\n- Amplifier Member: Requires a one-time $99 activation fee; grants priority fleet reservations (no strict daily session limit, dynamically allocated based on fleet capacity), access to the AI data engine, and beta updates, plus a 3x points earning multiplier on all teleoperation tasks.\n- Innovator Member: Upgraded premium tier; grants top ultra-priority robot fleet access with a fast-track live control queue (instant on-demand robot control), and a 5x Ultra Prisma points earning multiplier.\n* Wallet Fee: Users must maintain a small Solana balance (e.g., 0.01 - 0.02 SOL) in their connected wallets to cover standard blockchain network transaction fees for registration and interactions.\n* Discord Server Join Note: Joining the official PrismaX Discord is completely FREE. No paid membership (such as Amplifier or Innovator) is required to join the Discord server, participate in community discussions, or progress through the Discord progression system roles (from @Reactive up to @Groundbreaker). The paid memberships are entirely optional and only apply to the Robot Control Center teleoperation platform."
+  ],
+  [
+    "PRISMA POINTS & DAILY LOGINS",
+    "- Sign-up Bonus: Connecting a Solana Wallet (such as Phantom) instantly grants a 1,000 Prisma Points bonus.\n- Daily Login / Visit Rewards:\n  - Normal / Explorer Users (Free): Earn 10 Prisma Points daily by visiting/logging into the platform.\n  - Paid Amplifier Users ($99 one-time fee): Earn 30 Prisma Points daily (due to the 3x points multiplier).\n  - Innovator Users: Earn 50 Prisma Points daily (due to the 5x points multiplier).\n- Earning Points Note: Prisma Points are earned exclusively through platform dashboard activities (daily visits to app.prismax.ai, Solana wallet connection, whitepaper quizzes, and robot teleoperation sessions). Discord activity, server invites, or community roles do NOT award or grant Prisma Points under any circumstances. Earning Discord roles does not give points.\n- Robot Control Limits:\n  - There is no strict daily session cap on robot control for any tier. \n  - Free/Explorer users operate from the shared public pool (subject to queuing).\n  - Amplifier users get priority reservations, allowing multiple sessions per day optimized dynamically by fleet availability.\n  - Innovator users bypass queues via fast-track access (virtually unlimited on-demand control sessions).\n- Other Ways to Earn Points:\n  - Profile Completion: Earn the \"Explorer\" badge and secure your account by linking your Telegram ID, X handle, and username in settings.\n  - Whitepaper Quiz: Completing quizzes based on the PrismaX whitepaper rewards you with significant points (500 points per correct answer, 1,000-point bonus for a perfect score).\n  - Robot Teleoperation: Performing remote robot control sessions in the \"Live Control\" or \"Robot Fleet\" sections yields points based on active session contributions and data validation."
+  ],
+  [
+    "ROADMAP (Official)",
+    "- **Short-term:** Focus on teleoperations platform and visual data collection for model training. Currently, robotics adoption is not widespread, and teleoperators lack experience, but robotic companies need cost-effective visual data collection.\n- **Mid-term:** As robots become more autonomous, teleoperators will operate fleets to complete real tasks for real customers. Early-stage teleoperators will be more experienced and competitive in real-world labor marketplaces.\n- **Long-term:** Robots will achieve high degrees of autonomy based on foundational models developed in short and mid-term. The PrismaX network will shift towards providing production-level services for millions of robots with a focus on cost and efficiency."
+  ],
+  [
+    "REGIONAL AMBASSADOR PROGRAM",
+    "- PrismaX launched a Regional Ambassador Program (announced May 12, 2026)\n- Aimed at expanding the global PrismaX community"
+  ],
+  [
+    "OFFICIAL LINKS",
+    "- Official Website: https://bit.ly/4wzTkvX\n- Discord Server: https://discord.gg/prismaxai\n- Email Registration: https://bit.ly/4v0nuXH\n- Robot Control Center: https://bit.ly/42HgQJZ\n- Whitepaper: https://app.prismax.ai/whitepaper#introduction\n- Brand Kit: https://www.prismax.ai/brand-kit\n- X (Twitter): https://bit.ly/4fvl8dB\n- YouTube: https://www.youtube.com/@PrismaX-AI\n- Telegram: https://t.me/PrismaX_News\n* Note: These are the ONLY official links of PrismaX. Stay cautious of impersonators and phishing links. Verify with moderators if unsure."
+  ],
+  [
+    "PRISMAX PROGRESSION SYSTEM ROLES (Ranked from 1 to 7)",
+    "1. @Reactive (Role 1 in PrismaX Progression System)\n2. @Assistive (Role 2)\n3. @Proactive (Role 3)\n4. @Exploratory (Role 4)\n5. @Stabilized (Role 5)\n6. @Navigational (Role 6)\n7. @Groundbreaker (Final Role in PrismaX Progression System - extremely rare)\n\nRarity / Distribution Estimate:\n- The ratio of @Groundbreaker to @Reactive members should be approximately 1 to 5,000 - 10,000.\n\nHow to Get & Progress through Roles:\n- You need to contribute meaningfully to the community.\n- Contributions are manually reviewed on a weekly basis, focusing on fairness and the impact of your contributions.\n- It is all about quality over quantity! Consistent positive engagement and high-quality contributions are the key to advancing.\n- While the progression system is more or less fixed, there may be some changes over time based on community needs."
+  ]
+]

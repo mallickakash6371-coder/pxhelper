@@ -24,7 +24,11 @@ For a shared deployment, keep provider credentials on a protected backend. Never
 
 ## Service dependencies
 
-This repository contains the frontend. A static server displays the interface. Hosted chat, health checks and the community feed depend on separate services.
+The static server displays the interface. To run the API as well, install Node.js, run `npm ci` and start `npx vercel dev` from the project root.
+
+The server answers PrismaX questions from the bundled guide and recent updates without a key. Guide replies are labeled and use retrieval, not a language model. For generated answers, set `GROQ_API_KEY` in the Vercel production environment and redeploy. Alternatively enable `ENABLE_AI_GATEWAY=true` on an eligible Vercel account with AI Gateway access. Never publish credentials. Hosted providers can retain messages for model improvement.
+
+The feed checks the public PrismaX X timeline and official blog. It labels the source, caches responses briefly and falls back to saved content during outages. An in-memory chat limit applies per running instance. Configure deployment-wide limits before using a paid provider.
 
 | Endpoint | Purpose |
 | --- | --- |
